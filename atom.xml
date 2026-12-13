@@ -6,7 +6,7 @@
   <link href="/atom.xml" rel="self"/>
   
   <link href="http://spiiin.github.io/"/>
-  <updated>2026-12-12T10:01:32.000Z</updated>
+  <updated>2026-12-13T15:36:36.000Z</updated>
   <id>http://spiiin.github.io/</id>
   
   <author>
@@ -15,6 +15,30 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Про любительские движки</title>
+    <link href="http://spiiin.github.io/blog/1640633689/"/>
+    <id>http://spiiin.github.io/blog/1640633689/</id>
+    <published>2026-12-13T15:36:36.000Z</published>
+    <updated>2026-12-13T15:36:36.000Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" type="text&#x2F;css" href="https://cdn.jsdelivr.net/npm/hexo-tag-hint@0.3.1/dist/hexo-tag-hint.min.css"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><p>Немного вайна про создание своих движков. Если кратко — я и раньше не понмал, зачем люди это делают, и в эпоху ии ешё больше не понимаю.</p><p>Написание движков было постоянно окутано каким-то набором мифов</p><div id="gitalk-container"></div><script src="https://cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script><link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css"><script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script><script>var gitalkConfig = {"clientID":"Ov23liG1mZbiQOIdi91X","clientSecret":"e05812685eb741a752982b89dcf6f5b58dc10251","repo":"spiiin.github.io","owner":"spiiin","admin":["spiiin"],"distractionFreeMode":false};    gitalkConfig.id = md5(location.pathname);var gitalk = new Gitalk(gitalkConfig);    gitalk.render("gitalk-container");    </script><link rel="stylesheet" href="/css/spoiler.css" type="text/css"><script src="/js/spoiler.js" type="text/javascript" async></script>]]></content>
+    
+    <summary type="html">
+    
+      
+      
+        &lt;link rel=&quot;stylesheet&quot; type=&quot;text&amp;#x2F;css&quot; href=&quot;https://cdn.jsdelivr.net/npm/hexo-tag-hint@0.3.1/dist/hexo-tag-hint.min.css&quot;&gt;&lt;link rel=&quot;st
+      
+    
+    </summary>
+    
+    
+    
+      <category term="dev_method" scheme="http://spiiin.github.io/tags/dev-method/"/>
+    
+  </entry>
   
   <entry>
     <title>Game Design Basics: механики в пошаговых играх</title>
@@ -314,9 +338,9 @@
     
     
     
-      <category term="python" scheme="http://spiiin.github.io/tags/python/"/>
-    
       <category term="cpp" scheme="http://spiiin.github.io/tags/cpp/"/>
+    
+      <category term="python" scheme="http://spiiin.github.io/tags/python/"/>
     
       <category term="ai" scheme="http://spiiin.github.io/tags/ai/"/>
     
@@ -501,30 +525,6 @@
       <category term="games" scheme="http://spiiin.github.io/tags/games/"/>
     
       <category term="gamedesign" scheme="http://spiiin.github.io/tags/gamedesign/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Примитивизация темы</title>
-    <link href="http://spiiin.github.io/blog/3960413032/"/>
-    <id>http://spiiin.github.io/blog/3960413032/</id>
-    <published>2026-09-05T06:47:21.000Z</published>
-    <updated>2026-09-05T06:47:21.000Z</updated>
-    
-    <content type="html"><![CDATA[<link rel="stylesheet" type="text&#x2F;css" href="https://cdn.jsdelivr.net/npm/hexo-tag-hint@0.3.1/dist/hexo-tag-hint.min.css"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><p>Часто встречаю у относительно опытных программистов желание упростить сложную тему до уровня нескольких тезисов с претензией на серьёзное понимание темы. Есть много любителей, например, порассуждать об ООП или паттернах программирования. При этом вместо изучения первоисточников, берётся какой-нибудь доклад, который уже серьёзно искажает тему или показывает её только с одной стороны, оттуда выбираются какие-либо части, и получается “мой взгляд на паттерны” / “как я понял ECS” и подобные напевы Карузо по телефону. Или вообще, бывает программисты прямо признаются “это тема какая-то сложная, я не понял, зачем вообще эти рассуждения, поэтому придумал с нуля своё видение”, и выдают что-то, что вообще выворачивает идеи наизнанку. Хуже только, если автор дальше сам пишет про это статьи или делает доклады, запуская цикл примитивизации.</p><p>Относительно простой тест, перед тем как слушать чужие рассуждения:</p><ul><li>читал ли автор канонические материалы по теме. Даже если часть информации неактуальна, если общая идея всё еще обсуждается, то нужно знать контекст, из-за каких проблем вообще возникли оригинальные идеи</li><li>читал ли автор последние ХОРОШИЕ материалы по теме (раз в несколько лет да выйдет нормальный доклад). Т.е. в курсе ли автор вообще о современном дискурсе по теме, или “уже давно всё понял”</li></ul><p>Бывают ещё доклады на тему “я попробовал применить концепции X в пет-проджекте/как тимлид заставил использовать в команде, и вот что у меня получилось”. Полезность докладов от автором-примитивизаторов тоже сомнительна, даёт представление не об оригинальной концепции, а именно “что будет, если эту концепцию применять без понимания”.</p><p><em>Про паттерны, кстати, лучше вообще Кристофера Александера прочитать, а не GoF, прежде чем рассуждать самому. А то половина рассуждения будет на тему “а что же такое паттерн на самом деле”</em></p><div id="gitalk-container"></div><script src="https://cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script><link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css"><script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script><script>var gitalkConfig = {"clientID":"Ov23liG1mZbiQOIdi91X","clientSecret":"e05812685eb741a752982b89dcf6f5b58dc10251","repo":"spiiin.github.io","owner":"spiiin","admin":["spiiin"],"distractionFreeMode":false};    gitalkConfig.id = md5(location.pathname);var gitalk = new Gitalk(gitalkConfig);    gitalk.render("gitalk-container");    </script><link rel="stylesheet" href="/css/spoiler.css" type="text/css"><script src="/js/spoiler.js" type="text/javascript" async></script>]]></content>
-    
-    <summary type="html">
-    
-      
-      
-        &lt;link rel=&quot;stylesheet&quot; type=&quot;text&amp;#x2F;css&quot; href=&quot;https://cdn.jsdelivr.net/npm/hexo-tag-hint@0.3.1/dist/hexo-tag-hint.min.css&quot;&gt;&lt;link rel=&quot;st
-      
-    
-    </summary>
-    
-    
-    
-      <category term="log" scheme="http://spiiin.github.io/tags/log/"/>
     
   </entry>
   
