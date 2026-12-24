@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="ru"><head><!-- hexo injector head_begin start --><!-- Google tag (gtag.js) begins-->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-74CE2MTBK8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-74CE2MTBK8');
+    </script>
+    <!-- Google tag (gtag.js) ends-->
+    <!-- hexo injector head_begin end --><meta charset="UTF-8"><meta name="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1"><script>(() => {
+    const key = 'pandollo.fontSize';
+    let size = '100';
+
+    function applySize() {
+        document.documentElement.style.setProperty('--reading-size', size + '%');
+        document.querySelectorAll('.font-size button').forEach(button => {
+            button.setAttribute('aria-pressed', button.dataset.size === size);
+        });
+    }
+
+    function restoreSize() {
+        try {
+            const saved = localStorage.getItem(key);
+            if (['100', '150', '200'].includes(saved)) size = saved;
+        } catch {
+            // Storage may be disabled. Keep the current page usable.
+        }
+        applySize();
+    }
+
+    restoreSize();
+    window.addEventListener('pageshow', event => {
+        if (event.persisted) restoreSize();
+    });
+    document.addEventListener('DOMContentLoaded', () => {
+        applySize();
+        document.querySelectorAll('.font-size').forEach(group => {
+            group.hidden = false;
+            group.addEventListener('click', event => {
+                if (!event.target.matches('button')) return;
+                size = event.target.dataset.size;
+                applySize();
+                try {
+                    localStorage.setItem(key, size);
+                } catch {
+                    // The choice still applies until the next navigation.
+                }
+            });
+        });
+    });
+})();</script><title>Spiiin's blog | Game Design Basics: Эмерджентность</title><meta name="description" content=""><link rel="icon" href="/images/favicon.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif&amp;display=swap"><link rel="stylesheet" href="/css/highlights/darkula.css"><link rel="stylesheet" href="/css/main.css"><link rel="search" type="application/opensearchdescription+xml" href="http://spiiin.github.io/atom.xml" title="Spiiin's blog"><!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-shiki-plugin@latest/lib/codeblock.css">
+<style>:root{--hl-color:#abb2bf;--hl-bg:#282c34;--hltools-bg:#21252b;--hltools-color:#bbbbbc;--hlnumber-bg:#282c34;--hlnumber-color:#495162;--hlscrollbar-bg:#373c47;--hlexpand-bg:linear-gradient(180deg,rgba(40,44,52,0.1),rgba(40,44,52,0.9))}</style><!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="Spiiin's blog" type="application/atom+xml">
+
+<style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
+</head><body><div class="container"><header class="main-header"><h1 class="main-header__title uplize"><a class="main-header__title__link" href="/"><img class="header-image" src="/images/favicon.png" width="36" height="36">Spiiin's blog</a></h1><nav class="main-header__nav"><ul class="main-nav"><li class="main-nav__list"><a class="main-nav__list__link" href="/" target="_self">HOME</a></li><li class="main-nav__list"><a class="main-nav__list__link" href="/archives/" target="_self">ARCHIVE</a></li><li class="main-nav__list"><a class="main-nav__list__link" href="/tags/meta" target="_self">TAGS</a></li><li class="main-nav__list"><a class="main-nav__list__link" href="/blog/1" target="_self">ABOUT</a></li></ul></nav></header><main class="container__wrapper"><div class="pagination"><a class="pagination__link pagination__next" href="/blog/1640633689/">Раньше</a><div class="font-size" role="group" aria-label="Размер шрифта" hidden><button type="button" data-size="100">100%</button><button type="button" data-size="150">150%</button><button type="button" data-size="200">200%</button></div></div><article class="article post"><h3 class="article__title">Game Design Basics: Эмерджентность</h3><div class="article__date metadata"><div class="post-info">2026/12/23</div></div><div class="article__tags metadata">Tags:
+<a class="article__tags__link metadata" href="/tags/gamedesign/">gamedesign</a></div><div class="article__body"><link rel="stylesheet" type="text&#x2F;css" href="https://cdn.jsdelivr.net/npm/hexo-tag-hint@0.3.1/dist/hexo-tag-hint.min.css"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/hint.css/2.4.1/hint.min.css"><p>Об эмерджентности в геймдизайне (в механике и сюжете) заговорили где-то в начале двухтысячных (это вообще время взрыва полезной информации по гейдеву, как по технологиям, так и по дизайну, которую можно разбирать до сих пор, примерно как 60-е в контркультуре).</p>
+<p><a target="_blank" rel="noopener" href="https://eastern-lands.blogspot.com/2018/04/blog-post_23.html">Эмергентность - людология против нарратологии</a> - одна из граней дискуссии, что важнее в играх, но не единственная.</p>
+<p>Эмерджентный сюжет игры (в противоположность встроенному) — любые события, которые возникают из работы игровых механик, а не прописаны заранее. Вообще говоря, игры эмерджентны по своей природе — любая стычка с врагами может пройти различными способами. Игрок может лихо снести пачку скелетов из рокет лаунчера в одном прохождении, а в другом — в том же месте убегать от них в поисках аптечки, потому что у него не хватает здоровья или патронов. </p>
+<p>Дискуссия состояла в том, как лучше подходить к дизайну — насколько детально симулировать мир игры, чтобы в нём могли возникать сложные эмерджентные явления. Тема в целом очень широкая, я приведу здесь несколько исторически важных докладов/статей, а также для сравнения — несколько современных примеров.</p>
+<p>В качестве игр со встроенным сюжетом можно привести <code>Half-Life</code> или <code>Final Fantasy 7</code>. Гейб Ньюэлл в одном из докладов описывал его:</p>
+<blockquote>
+<p>Вознаграждение в Half-Life — увидеть новых монстров, сюжет продвигается вперед, получить новое веселое оружие, увидеть что-то действительно крутое</p>
+</blockquote>
+<p>Преимущество такого подхода — дизайнеры в точности знают, когда и что показать игроку хотят показать игроку. Недостаток — дороговизна производства контента. Игрок привыкает, что ему в каждой части должны показать что-то новое, уникальное. Это влияет и на способ производства игры — разбивает её на главы и части, которые иногда приходится выпускать изолированно эпизодами, потому что делать их долго и дорого.</p>
+<p>Примеры игр с эмерджентным подходом — <code>Sims</code> или <code>Deus Ex</code>. Эти игры симулирует системы на более низком уровне, за счет чего игрок могут выстроиться не задуманные изначально ситуации.</p>
+<p><a target="_blank" rel="noopener" href="https://8kindsoffun.com/">https://8kindsoffun.com/</a> - тут в ppt валяются два важных доклада Марка ЛеБлана<br>gdc 2000 Formal Design Tools: Emergent Complexity, Emergent Narrative<br>gdc 1999 - Formal Design Tools: Feedback Systems and the Dramatic Structure of Competition - доклад про эмерджентный/встроенный нарратив</p>
+<p>Отдельные подсистемы являются мини-играми, но они не работают изолированно, а только одновременно с другими.<br>Ресурсы — это среда, через которую взаимодействуют различные системы</p>
+<ul>
+<li>две системы могут потреблять один и тот же ресурс</li>
+<li>одна система может производить ресурс, который потребляет другая</li>
+<li>конвертация одного ресурса в другой</li>
+</ul>
+<p>Также он вводит важную концепцию петель в оценке систем (сейчас её приводят практически в каждой книге по геймдизайну). Система может иметь петлю с положительной или отрицательной обратной связью (поощрение побеждающего/поощрение проигрывающего). Как пример системы с обратной связью в реальном мире — обогреватель с датчиком температоры. Датчик измеряет температуру и в случае значения ниже указанного значение включает нагрев (отрицательная обратная связь позволяет убрать отклонение от желаемого значения).</p>
+<p>Ресурсы это энергия, и дизайн должен защищать от слишком резких скачков (иначе появляется вырожденная стратегия — самая важная система, нет смысла заниматься другими, которые не дадут скачка).</p>
+<ul>
+<li>Negative feedback stabilizes the game.</li>
+<li>Positive feedback destabilizes the game.</li>
+<li>Stability is game balance.</li>
+</ul>
+<p><a target="_blank" rel="noopener" href="https://www.witchboy.net/articles/the-future-of-game-design-moving-beyond-deus-ex-and-other-dated-paradigms/">The Future of Game Design: Moving Beyond Deus Ex and Other Dated Paradigms</a> - геймдизайн Deus Ex, концепция иммерсив симов с подробной симуляцией мира.</p>
+<p>Здесь же выдвигается предположение, что итоговые затраты на создание контента уменьшаются. Сложнее спроектировать и настроить базовые системы, но в итоге добавление новых систем может нелинейно повышать количество того, что возможно в игре.</p>
+<blockquote>
+<p>во время демонстрации я поинтересовался типами заклинаний, которые в бумажных ролевых играх часто используются интересными способами, выходящими за рамки прямого боя. Например: может ли игрок заморозить водоём (в пещере, показанной в демонстрации), чтобы создать обходной путь для врага? Может ли игрок поднять лёгкого врага в воздух и таким образом обойти его, не прибегая к насилию? Может ли игрок принять облик безобидного животного и прокрасться мимо гоблина? Может ли игрок создать фальшивые звукоиздающие сущности, которые отвлекут врага?</p>
+</blockquote>
+<p><em>Уровень запроса к дизайну заклинаний, до которого оставалась еще пара десятков лет (Baldurs Gate 3). Ну или если поискать, то уже <a target="_blank" rel="noopener" href="https://nethackwiki.com/wiki/Source:NetHack_3.4.3/src/zap.c#line3625">было</a> в NetHack</em><br><a target="_blank" rel="noopener" href="https://groups.google.com/g/rec.games.roguelike.nethack/c/NdmYt3Z2sUc">линк</a> - “Когда я добрался до острова Медузы, мне было нечем переправиться через воду. К счастью, на одном из островов оказался зимний волк, и я использовал его ледяное дыхание, чтобы заморозить ров”.</p>
+<blockquote>
+<p>Сколько мин нужно, чтобы залезть на произвольную стену в Deus Ex? Две. Одну лепим на стену, запрыгиваем на неё, лепим вторую чуть выше. Перепрыгиваем, снимаем нижнюю, лепим ещё выше. И так пока не кончится стена.</p>
+</blockquote>
+<p><em>пример нежелательной эмерджентности</em></p>
+<p><a target="_blank" rel="noopener" href="https://howtomarketagame.com/2024/12/27/what-are-crafty-buildy-strategy-simulation-games/">What are Crafty Buildy Strategy Simulation Games?</a> - Крис Жуковски в 2024 году оценивает весь спектр жанров, выросших из идей эмерджентного подхода к дизайну, достаточно семинальная идея (это уже далеко не те иммерсив симы которыми их видели в двухтысячных). Крис подчеркивает возможности для инди, так как позволяет с небольшим количеством контента получить большее количество геймплея.</p>
+<p><a target="_blank" rel="noopener" href="https://craftofgamesystems.wordpress.com/2011/12/30/system-design-general-guidelines/">System Design General Guidelines</a> - заметки о свойствах хороших систем от геймдизайнера WoW<br><a target="_blank" rel="noopener" href="https://craftofgamesystems.wordpress.com/2011/12/30/flexible-powerful-systems/">Flexible, Powerful Systems</a></p>
+<p>Понятность: Компоненты системы и то, как они взаимодействуют, должны быть понятны.<br>Последовательность: Правила и контент должны функционировать одинаково во всех областях вашей игры.<br>Предсказуемость: Разработчики должны уметь предсказывать, как система будет вести себя в новых условиях.<br>Расширяемость: Система должна легко расширяться за счет новых правил и типов контента.<br>Элегантность: Системы должны стремиться создавать сложные ситуации из простых компонентов.<br>(Также в других источниках приводится композируемость - возможность встраивать системы в иерархии)</p>
+<ul>
+<li><a href="/blog/3157086668/" title="Space Station 13">Space Station 13</a> - Станция 13, как игра с эмерджентным геймплеем и механиками на нескольких уровнях (подробная симуляция очень большого количества систем и RP-геймплей с эмерджентностью за счет вариативности взаимодействия игроков).</li>
+</ul>
+<p><a target="_blank" rel="noopener" href="https://tomforsyth1000.github.io/papers/cellular_automata_for_physical_modelling.html">Cellular Automata for Physical Modelling</a> - статья о моделировании процессов в играх через клеточные автоматы.</p>
+<p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=QyMsF31NdNc">Breaking Conventions with The Legend of Zelda: Breath of the Wild</a> - про физику и химию в Legend of Zelda: BoTW. В этой игре ОЧЕНЬ много симуляции различных систем — я как-то ковырялся в её ресурсах через редактор, когда пытался найти, где обитают какие-то бабочки и почему я не могу найти их. А обитают они не в одном месте, а в зависимости от погоды — мигрировали в какой-то соседний регион. Также в игра поддерживает изменение уровня воды в любой точке до любого уровня (реально используется наполнение каких-либо водоёмов). Но доклад в основном про сочетание различных систем. Большое количество симуляции требует ее добавление во все элементы мира, чтобы избежать фрустрации игрока от того, что некоторые объекты не работают по общим правилам. Эта игра — образец одного из современных направлений дизайна эмерджентных систем.</p>
+<p><strong><code>Ещё ссылки</code></strong>:</p>
+<p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=VdqhHKjepiE">RimWorld: Contrarian, Ridiculous, and Impossible Game Design Methods</a> - доклад 2017 года Тайнана Сильвестра про процедурную генерацию сюжетов. Ещё одно направление эмерджентности, сюжеты сложно сгенерировать с нуля, или собрать композицию, так что это по прежнему открытая область для исследований. В этом направлении также есть книга Tanya X. Short. Процедурная генерация как контента так и сюжетов — отдельная большая тема, косвенно связанная с эмерджентностью — как создавать окружение, в котором системы “заиграют”. Туда же — про истории <code>Dwarf Fortress</code> и <code>Caves of Qud</code>.</p>
+<p><a target="_blank" rel="noopener" href="https://www.jesperjuul.net/text/openandtheclosed.html">The Open and the Closed: Games of Emergence and Games of Progression</a></p>
+<ul>
+<li><a href="/blog/100403947/" title="Game design basics: ортогональный дизайн">Game design basics: ортогональный дизайн</a> - принцип выбора способностей так, чтобы они задействовали различные системы.</li>
+</ul>
+<p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=IcUBI-YVRY8">Space Asshole</a> - клип, just for fun. Полная разрушаемость как основа эмерджентного геймплея.</p>
+
+<div id="gitalk-container"></div>
+<script src="https://cdn.bootcss.com/blueimp-md5/2.12.0/js/md5.min.js"></script><link rel="stylesheet" href="https://unpkg.com/gitalk/dist/gitalk.css"><script src="https://unpkg.com/gitalk/dist/gitalk.min.js"></script>
+
+		<script>
+		var gitalkConfig = {"clientID":"Ov23liG1mZbiQOIdi91X","clientSecret":"e05812685eb741a752982b89dcf6f5b58dc10251","repo":"spiiin.github.io","owner":"spiiin","admin":["spiiin"],"distractionFreeMode":false};
+	    gitalkConfig.id = md5(location.pathname);
+		var gitalk = new Gitalk(gitalkConfig);
+	    gitalk.render("gitalk-container");
+	    </script><link rel="stylesheet" href="/css/spoiler.css" type="text/css"><script src="/js/spoiler.js" type="text/javascript" async></script></div></article><div class="pagination"><a class="pagination__link pagination__next" href="/blog/1640633689/">Раньше</a><div class="font-size" role="group" aria-label="Размер шрифта" hidden><button type="button" data-size="100">100%</button><button type="button" data-size="150">150%</button><button type="button" data-size="200">200%</button></div></div></main><footer class="footer metadata"><p class="footer__text">© 2026 spiiin</p><p class="footer__text">Powered by <a class="footer__text__link" href="https://hexo.io/" target="_blank">Hexo</a> &amp; <a class="footer__text__link" href="https://pages.github.com/" target="_blank">Github Page</a></p></footer></div><!-- hexo injector body_end start -->
+  <script>
+  const CODE_CONFIG = {
+    beautify: undefined,
+    highlightCopy: undefined,
+    highlightLang: undefined,
+    highlightHeightLimit: undefined,
+    isHighlightShrink: undefined,
+    copy: {
+      success: 'undefined',
+      error: 'undefined',
+      noSupport: 'undefined',
+    }
+  };
+  console.log(
+    `%c hexo-shiki-plugin %c v1.0.27 %c https://github.com/nova1751/hexo-shiki-plugin`,
+    "color: #fff; background: #5f5f5f",
+    "color: #fff; background: #80c8f8",
+    ""
+  );
+  </script>
+  <!-- hexo injector body_end end --></body></html>
